@@ -149,11 +149,11 @@ function conversationKey(a, b) { return [a, b].sort().join("_"); }
 
 // ---------- Gift Catalog ----------
 const GIFT_CATALOG = [
-    { id: "rose", name: "Rose", emoji: "🌹", price: 10000 },
-    { id: "heart", name: "Heart", emoji: "❤️", price: 20000 },
-    { id: "crown", name: "Crown", emoji: "👑", price: 10000 },
-    { id: "car", name: "Sports Car", emoji: "🏎️", price: 50000 },
-    { id: "rocket", name: "Rocket", emoji: "🚀", price: 100000 }
+    { id: "rose", name: "Rose", emoji: "🌹", price: 10 },
+    { id: "heart", name: "Heart", emoji: "❤️", price: 20 },
+    { id: "crown", name: "Crown", emoji: "👑", price: 100 },
+    { id: "car", name: "Sports Car", emoji: "🏎️", price: 500 },
+    { id: "rocket", name: "Rocket", emoji: "🚀", price: 1000 }
 ];
 
 function levelFromCoins(coins) {

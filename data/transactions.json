@@ -1,0 +1,514 @@
+[
+  {
+    "id": "6ad333c43bd1e24d",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -10,
+    "note": "Gift sent: Rose",
+    "time": "2026-07-19T01:03:45.651Z"
+  },
+  {
+    "id": "118ce3707a551e9c",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -10,
+    "note": "Gift sent: Rose",
+    "time": "2026-07-19T01:03:49.450Z"
+  },
+  {
+    "id": "fb8292ceda8c2451",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -10,
+    "note": "Gift sent: Rose",
+    "time": "2026-07-19T01:03:51.262Z"
+  },
+  {
+    "id": "6c2d4b0825b64267",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": 6999930,
+    "note": "Admin adjustment",
+    "time": "2026-07-19T01:04:14.702Z"
+  },
+  {
+    "id": "d748853c9b5333b1",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:04:20.270Z"
+  },
+  {
+    "id": "c2fe1a4ec37bbbfa",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:04:50.571Z"
+  },
+  {
+    "id": "b05ea79d4d575652",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:04:58.997Z"
+  },
+  {
+    "id": "410ae4b9787d082e",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:00.591Z"
+  },
+  {
+    "id": "17f51cf7b226c211",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:02.041Z"
+  },
+  {
+    "id": "4511bad214c0e221",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:02.563Z"
+  },
+  {
+    "id": "96f479bb8e03a0bf",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:03.477Z"
+  },
+  {
+    "id": "882b6e68e9ee3c9e",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:04.350Z"
+  },
+  {
+    "id": "775b71331f066e72",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:05.176Z"
+  },
+  {
+    "id": "cd268299e75708a1",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:06.006Z"
+  },
+  {
+    "id": "4888c5d721235e15",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:08.180Z"
+  },
+  {
+    "id": "760d16d336bd52cd",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:09.764Z"
+  },
+  {
+    "id": "089af52e376d8225",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:11.435Z"
+  },
+  {
+    "id": "b0dddc2e38e755f6",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:13.012Z"
+  },
+  {
+    "id": "f7957b1438622084",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:23.699Z"
+  },
+  {
+    "id": "4667d846590519cf",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:25.228Z"
+  },
+  {
+    "id": "510a8260c37e9d08",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:26.342Z"
+  },
+  {
+    "id": "629b1dd99cc6760d",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:27.211Z"
+  },
+  {
+    "id": "6f46427344f72f48",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:28.184Z"
+  },
+  {
+    "id": "f667d214da4be85f",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:29.137Z"
+  },
+  {
+    "id": "6c06997863e33571",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:30.092Z"
+  },
+  {
+    "id": "52a6a6c4fc171c42",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:31.126Z"
+  },
+  {
+    "id": "897015c798cbc308",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:32.323Z"
+  },
+  {
+    "id": "28701d34839910e7",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:35.199Z"
+  },
+  {
+    "id": "570ffc1114af8eb1",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:37.692Z"
+  },
+  {
+    "id": "136c63e78ed16e09",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:38.813Z"
+  },
+  {
+    "id": "a8bc772ee478017d",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:39.969Z"
+  },
+  {
+    "id": "4b624d7ca82ac011",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:41.719Z"
+  },
+  {
+    "id": "d0c353919a545880",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:42.723Z"
+  },
+  {
+    "id": "9e95bff230ce70a0",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:43.721Z"
+  },
+  {
+    "id": "5f4244070557f3c5",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:44.621Z"
+  },
+  {
+    "id": "9e3150784acff945",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:45.539Z"
+  },
+  {
+    "id": "83ac84070326cfe8",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:46.736Z"
+  },
+  {
+    "id": "8feebad419da1b81",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:47.653Z"
+  },
+  {
+    "id": "8c06843b86220e86",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:54.984Z"
+  },
+  {
+    "id": "7378399b068a2d15",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:55.942Z"
+  },
+  {
+    "id": "ee2368db2eab35ca",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:56.895Z"
+  },
+  {
+    "id": "f3f2ca7ec1953291",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:57.779Z"
+  },
+  {
+    "id": "f7bcf58cd8f4db29",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:58.746Z"
+  },
+  {
+    "id": "40da5fe68118b8fe",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:05:59.573Z"
+  },
+  {
+    "id": "a00a95de1a8dfa2d",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:00.430Z"
+  },
+  {
+    "id": "0da1e83b45de5c9b",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:01.209Z"
+  },
+  {
+    "id": "6d2a14a132275f7d",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:02.666Z"
+  },
+  {
+    "id": "cd2cd1278e5cb441",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:03.386Z"
+  },
+  {
+    "id": "bfe49b8d011795d3",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:05.121Z"
+  },
+  {
+    "id": "262bcd702201db56",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:05.930Z"
+  },
+  {
+    "id": "f4be09a570e500cb",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:08.287Z"
+  },
+  {
+    "id": "e54d70135276ab46",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:09.359Z"
+  },
+  {
+    "id": "abcb4e174b750d90",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:10.524Z"
+  },
+  {
+    "id": "9da2dc6236b0ff08",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:13.009Z"
+  },
+  {
+    "id": "d2af2dea2914f970",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:20.823Z"
+  },
+  {
+    "id": "cb85da3ea74d8407",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:22.649Z"
+  },
+  {
+    "id": "b0596eafc628882f",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:28.356Z"
+  },
+  {
+    "id": "390a8bf5e638e799",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:29.670Z"
+  },
+  {
+    "id": "f575a2def351a7c3",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:30.791Z"
+  },
+  {
+    "id": "d446edb10b0f48ca",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:31.605Z"
+  },
+  {
+    "id": "cabe1209c7ed6d84",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:32.331Z"
+  },
+  {
+    "id": "0a53460d7ef7078e",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:33.134Z"
+  },
+  {
+    "id": "f22f7be6c40ddeac",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:33.994Z"
+  },
+  {
+    "id": "33809306f4fec7d6",
+    "userId": "65334143",
+    "currency": "coins",
+    "amount": -1000,
+    "note": "Gift sent: Rocket",
+    "time": "2026-07-19T01:06:34.828Z"
+  }
+]

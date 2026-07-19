@@ -1,0 +1,23 @@
+{
+  "9832389581": {
+    "userId": "65334143",
+    "name": "User_65334143",
+    "mobile": "9832389581",
+    "photo": "",
+    "followers": 0,
+    "following": 0,
+    "followersList": [],
+    "followingList": [],
+    "visitors": 0,
+    "coins": 6940000,
+    "diamonds": 0,
+    "level": 34701,
+    "vipLevel": 0,
+    "banned": false,
+    "agencyId": null,
+    "isHost": false,
+    "activeFrame": null,
+    "lastDailyRewardAt": null,
+    "lastWeeklyRewardAt": null
+  }
+}

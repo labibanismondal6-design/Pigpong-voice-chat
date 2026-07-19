@@ -1,0 +1,20 @@
+{
+  "10000001": {
+    "roomId": "10000001",
+    "roomName": "Room 1",
+    "hostId": "501",
+    "hostName": "User_501",
+    "adminIds": [],
+    "background": null,
+    "agencyId": null
+  },
+  "1784422618416": {
+    "roomId": "1784422618416",
+    "roomName": "Welcome",
+    "hostId": "25990076",
+    "hostName": "NOYON",
+    "adminIds": [],
+    "background": "/backgrounds/1784422859758-5955.jpg",
+    "agencyId": null
+  }
+}

@@ -145,16 +145,27 @@ function findUserByUserId(userId) {
 
 // ---------- Private Messages ----------
 let privateMessages = safeRead(MESSAGES_FILE, {});
-function conversationKey(a, b) { return [a, b].sort().join("_"); }
-
+function conversationKey(a, b) { return [a, b].sort().join("|"); }
 // ---------- Gift Catalog ----------
 const GIFT_CATALOG = [
-    { id: "rose", name: "Rose", emoji: "🌹", price: 10 },
-    { id: "heart", name: "Heart", emoji: "❤️", price: 20 },
-    { id: "crown", name: "Crown", emoji: "👑", price: 100 },
-    { id: "car", name: "Sports Car", emoji: "🏎️", price: 500 },
-    { id: "rocket", name: "Rocket", emoji: "🚀", price: 1000 }
+  { id: "rose",        name: "Rose",          emoji: "🌹", price: 10,      animation: "rose" },
+  { id: "heart",       name: "Heart",         emoji: "❤️", price: 20,      animation: "heart" },
+  { id: "kiss",        name: "Kiss",          emoji: "😘", price: 50,      animation: "kiss" },
+  { id: "cake",        name: "Cake",          emoji: "🎂", price: 100,     animation: "cake" },
+  { id: "teddy",       name: "Teddy Bear",    emoji: "🧸", price: 200,     animation: "teddy" },
+  { id: "ring",        name: "Diamond Ring",  emoji: "💍", price: 500,     animation: "ring" },
+  { id: "crown",       name: "Royal Crown",   emoji: "👑", price: 1000,    animation: "crown" },
+  { id: "diamond",     name: "Diamond",       emoji: "💎", price: 2000,    animation: "diamond" },
+  { id: "sportscar",   name: "Sports Car",    emoji: "🏎️", price: 5000,    animation: "sportscar" },
+  { id: "rocket",      name: "Rocket",        emoji: "🚀", price: 10000,   animation: "rocket" },
+  { id: "helicopter",  name: "Helicopter",    emoji: "🚁", price: 20000,   animation: "helicopter" },
+  { id: "jet",         name: "Private Jet",   emoji: "🛩️", price: 50000,   animation: "jet" },
+  { id: "yacht",       name: "Luxury Yacht",  emoji: "🛥️", price: 100000,  animation: "yacht" },
+  { id: "castle",      name: "Royal Castle",  emoji: "🏰", price: 200000,  animation: "castle" },
+  { id: "dragon",      name: "Golden Dragon", emoji: "🐉", price: 500000,  animation: "dragon" },
+  { id: "phoenix",     name: "Phoenix",       emoji: "🔥", price: 1000000, animation: "phoenix" }
 ];
+
 
 function levelFromCoins(coins) {
     return Math.max(1, Math.floor(coins / 200) + 1);
